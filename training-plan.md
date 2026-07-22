@@ -29,7 +29,7 @@ APIs come early (Chapter 2) so there's something concrete to prompt against in C
 | 6 | [Customization — Fine-tuning & Adaptation](chapters/06-customization.md) | the adaptation ladder; pick the right rung |
 | 7 | [Evaluation, Safety & Reliability](chapters/07-evaluation.md) | shipping with confidence, not vibes |
 | 8 | [Deployment & Production](chapters/08-deployment.md) | run an LLM feature for real |
-| 9 | Capstone Project | _to be planned_ |
+| 9 | [Capstone Project](chapters/09-capstone.md) | ship a complete, defensible, production-grade LLM feature with eval, traces, resilience, and design log |
 
 ## Chapters
 
