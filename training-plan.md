@@ -14,6 +14,13 @@ depth of this program is in chapters 2–8 (APIs, prompting, RAG, agents, adapta
 deployment). Every Foundation topic is taught through one lens: **"how does this change
 something I'd build?"**
 
+## Prerequisite engineering track
+
+If Python, FastAPI, SQL, async programming, testing, and Docker are not already comfortable, start
+with the [Python & FastAPI Plan for AI Engineers](python-fastapi-plan.md). It builds one backend from
+core Python through a production-style AI API. Experienced backend engineers can use its weekly
+gates as a diagnostic and skip material they can already demonstrate.
+
 ## Course spine
 
 Chapters are numbered in reading order — work straight through 1 → 8, then the Capstone.
